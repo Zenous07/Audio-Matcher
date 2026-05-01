@@ -1,0 +1,8 @@
+resemblyzer
+faiss-cpu
+pydub
+gradio
+numpy
+tqdm
+librosa
+scipy

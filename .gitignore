@@ -1,0 +1,8 @@
+audios/*
+index/*
+
+__pycache__/*
+*.pyc
+
+!audios/.gitkeep
+!index/.gitkeep
